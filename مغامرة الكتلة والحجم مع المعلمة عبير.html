@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<!-- saved from url=(0028)http://127.0.0.1:5500/+.html -->
+<html lang="ar" dir="rtl"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style>body {transition: opacity ease-in 0.2s; } 
+body[unresolved] {opacity: 0; display: block; overflow: hidden; position: relative; } 
+</style>
+
+<title>مغامرة الكتلة والحجم مع المعلمة عبير</title>
+
+<style>
+    body {
+        font-family: "Tahoma", Arial;
+        background: linear-gradient(135deg, #e0f2fe 0%, #fef9c3 100%);
+        background-attachment: fixed;
+        color: #1e293b;
+        padding: 20px;
+        line-height: 1.6;
+    }
+
+    .container {
+        background: rgba(255, 255, 255, 0.95);
+        padding: 30px;
+        border-radius: 25px;
+        max-width: 900px;
+        margin: auto;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        border: 3px solid #38bdf8;
+    }
+
+    .story-section {
+        background: #fff;
+        padding: 25px;
+        border-radius: 20px;
+        border-right: 8px solid #fbbf24;
+        margin-bottom: 30px;
+        box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+    }
+
+    .story-text {
+        font-size: 20px;
+        color: #334155;
+        text-align: justify;
+    }
+
+    .quiz-title {
+        text-align: center;
+        color: #0369a1;
+        font-size: 32px;
+        margin-top: 40px;
+        border-top: 2px dashed #bae6fd;
+        padding-top: 20px;
+    }
+
+    .score-board {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .score-badge {
+        background: #0ea5e9;
+        color: white;
+        padding: 10px 30px;
+        border-radius: 50px;
+        font-weight: bold;
+        font-size: 20px;
+        display: inline-block;
+    }
+
+    .qbox {
+        background: #f8fafc;
+        margin-bottom: 20px;
+        padding: 20px;
+        border-radius: 15px;
+        border: 1px solid #e2e8f0;
+    }
+
+    .q-text {
+        font-size: 21px;
+        font-weight: bold;
+        color: #0c4a6e;
+        margin-bottom: 15px;
+        display: block;
+    }
+
+    .options-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    button {
+        padding: 12px;
+        font-size: 18px;
+        border-radius: 12px;
+        border: 2px solid #bae6fd;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: bold;
+        background: white;
+        color: #0369a1;
+    }
+
+    button:hover:not(:disabled) {
+        background: #fef08a;
+        border-color: #fbbf24;
+        transform: translateY(-2px);
+    }
+
+    .correct { background: #22c55e !important; color: white !important; border-color: #16a34a; }
+    .wrong { background: #ef4444 !important; color: white !important; border-color: #dc2626; }
+
+    #final-screen {
+        display: none;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: white;
+        padding: 40px;
+        border-radius: 30px;
+        text-align: center;
+        border: 5px solid #fbbf24;
+        z-index: 10000;
+        box-shadow: 0 0 50px rgba(0,0,0,0.2);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="story-section">
+        <h2 style="color: #0ea5e9; margin-top: 0;">📖 قصة الدرس: الصندوق العجيب</h2>
+        <div class="story-text">
+            في يومٍ مشمس في مدرسة صغيرة، دخلت <b>المعلمة عبير</b> إلى الصف وهي تحمل صندوقًا مليئًا بالأدوات الغريبة. 
+            جلست الطالبتان <b>دانة</b> و<b>فاطمة</b> في الصف الأمامي، وكلتاهما متحمسة لمعرفة ما بداخل الصندوق.
+            <br><br>
+            ابتسمت المعلمة وقالت: "اليوم سنتعلم عن الكتلة والحجم بطريقة ممتعة!" 
+            أخرجت المعلمة كرة حديدية صغيرة وقطعة إسفنج كبيرة، وسألت: "برأيكم، أيهما أثقل؟" 
+            قالت دانة بسرعة: "الإسفنج أكبر، إذًا هو أثقل!" لكن فاطمة ترددت وقالت: "لا أعلم... ربما الكرة؟"
+            <br><br>
+            ابتسمت <b>المعلمة عبير</b> ووضعت كل شيء على الميزان. اتضح أن الكرة الحديدية الصغيرة كانت أثقل من الإسفنج الكبير! 
+            وقالت: "هذا ما نسميه <b>الكتلة</b>، وهي مقدار ما يحتويه الجسم من مادة، وليس حجمه فقط."
+            <br><br>
+            ثم أحضرت كأسًا زجاجيًا وملأته بالماء، وأسقطت كرة صغيرة بداخله، فارتفع مستوى الماء. 
+            سألت: "ماذا حدث؟" قالت فاطمة: "الماء ارتفع!" ردت المعلمة: "ممتاز! هذا لأن الكرة تشغل حيزًا من الفراغ، وهذا ما نسميه <b>الحجم</b>."
+        </div>
+    </div>
+
+    <h1 class="quiz-title">🧠 اختبر فهمك مع دانة وفاطمة</h1>
+    <div class="score-board">
+        <div class="score-badge">النقاط: <span id="score">0</span> / 10</div>
+    </div>
+
+    <div id="quiz">
+        <div class="qbox">
+            <span class="q-text">1. ماذا كانت تحمل المعلمة عبير في الصندوق؟</span>
+            <div class="options-grid">
+                <button data-correct="false" onclick="check(this)">كتب تلوين</button><button data-correct="false" onclick="check(this)">طعام للطلاب</button><button data-correct="true" onclick="check(this)">أدوات غريبة للدرس</button><button data-correct="false" onclick="check(this)">ألعاب رياضية</button>
+            </div>
+        </div>
+        <div class="qbox">
+            <span class="q-text">2. أيهما كان أثقل في تجربة الميزان؟</span>
+            <div class="options-grid">
+                <button data-correct="false" onclick="check(this)">كلاهما متساويان</button><button data-correct="true" onclick="check(this)">الكرة الحديدية الصغيرة</button><button data-correct="false" onclick="check(this)">الماء</button><button data-correct="false" onclick="check(this)">قطعة الإسفنج الكبيرة</button>
+            </div>
+        </div>
+        <div class="qbox">
+            <span class="q-text">3. ما هو تعريف الكتلة كما قالت المعلمة عبير؟</span>
+            <div class="options-grid">
+                <button data-correct="false" onclick="check(this)">لون الجسم وشكله</button><button data-correct="true" onclick="check(this)">مقدار ما يحتويه الجسم من مادة</button><button data-correct="false" onclick="check(this)">سرعة الجسم</button><button data-correct="false" onclick="check(this)">الحيز الذي يشغله الجسم</button>
+            </div>
+        </div>
+        <div class="qbox">
+            <span class="q-text">4. لماذا ارتفع مستوى الماء في الكأس؟</span>
+            <div class="options-grid">
+                <button data-correct="false" onclick="check(this)">لأن الكأس انكسر</button><button data-correct="false" onclick="check(this)">لأن الماء تبخر</button><button data-correct="false" onclick="check(this)">لأن الكرة ذابت</button><button data-correct="true" onclick="check(this)">لأن الكرة تشغل حيزاً (حجم)</button>
+            </div>
+        </div>
+        <div class="qbox">
+            <span class="q-text">5. ما هو تعريف الحجم؟</span>
+            <div class="options-grid">
+                <button data-correct="true" onclick="check(this)">الحيز الذي يشغله الجسم</button><button data-correct="false" onclick="check(this)">قوة الجاذبية</button><button data-correct="false" onclick="check(this)">مقدار المادة</button><button data-correct="false" onclick="check(this)">وزن الجسم على الميزان</button>
+            </div>
+        </div>
+        <div class="qbox">
+            <span class="q-text">6. هل الشيء الأكبر حجماً يكون دائماً أثقل كتلة؟</span>
+            <div class="options-grid">
+                <button data-correct="true" onclick="check(this)">ليس دائماً (مثل الإسفنج)</button><button data-correct="false" onclick="check(this)">نعم دائماً</button><button data-correct="false" onclick="check(this)">لا أعرف</button><button data-correct="false" onclick="check(this)">فقط في الماء</button>
+            </div>
+        </div>
+        <div class="qbox">
+            <span class="q-text">7. ما هي الأداة التي استخدمتها المعلمة لمقارنة الثقل؟</span>
+            <div class="options-grid">
+                <button data-correct="false" onclick="check(this)">المجهر</button><button data-correct="false" onclick="check(this)">المسطرة</button><button data-correct="true" onclick="check(this)">الميزان</button><button data-correct="false" onclick="check(this)">الساعة</button>
+            </div>
+        </div>
+        <div class="qbox">
+            <span class="q-text">8. من هي الطالبة التي قالت إن الإسفنج أثقل في البداية؟</span>
+            <div class="options-grid">
+                <button data-correct="false" onclick="check(this)">عبير</button><button data-correct="false" onclick="check(this)">فاطمة</button><button data-correct="false" onclick="check(this)">ليلى</button><button data-correct="true" onclick="check(this)">دانة</button>
+            </div>
+        </div>
+        <div class="qbox">
+            <span class="q-text">9. كيف وصفت دانة العلم في نهاية القصة؟</span>
+            <div class="options-grid">
+                <button data-correct="false" onclick="check(this)">العلم صعب جداً</button><button data-correct="false" onclick="check(this)">العلم غريب</button><button data-correct="false" onclick="check(this)">العلم طويل</button><button data-correct="true" onclick="check(this)">العلم ممتع فعلاً</button>
+            </div>
+        </div>
+        <div class="qbox">
+            <span class="q-text">10. الدرس كان يتحدث عن الفرق بين؟</span>
+            <div class="options-grid">
+                <button data-correct="true" onclick="check(this)">الكتلة والحجم</button><button data-correct="false" onclick="check(this)">البر والبحر</button><button data-correct="false" onclick="check(this)">الليل والنهار</button><button data-correct="false" onclick="check(this)">الأسد والفيل</button>
+            </div>
+        </div></div>
+</div>
+
+<div id="final-screen">
+    <h2 id="final-msg" style="color: #0369a1;"></h2>
+    <button onclick="location.reload()" style="background: #fbbf24; padding: 10px 30px;">إعادة المحاولة 🔄</button>
+</div>
+
+<audio id="correctSound" src="https://www.soundjay.com/buttons/sounds/button-3.mp3"></audio>
+<audio id="wrongSound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+
+<script>
+const questions = [
+    { q:"ماذا كانت تحمل المعلمة عبير في الصندوق؟", answers:["أدوات غريبة للدرس","كتب تلوين","طعام للطلاب","ألعاب رياضية"], correct:0 },
+    { q:"أيهما كان أثقل في تجربة الميزان؟", answers:["الكرة الحديدية الصغيرة","قطعة الإسفنج الكبيرة","كلاهما متساويان","الماء"], correct:0 },
+    { q:"ما هو تعريف الكتلة كما قالت المعلمة عبير؟", answers:["مقدار ما يحتويه الجسم من مادة","لون الجسم وشكله","الحيز الذي يشغله الجسم","سرعة الجسم"], correct:0 },
+    { q:"لماذا ارتفع مستوى الماء في الكأس؟", answers:["لأن الكرة تشغل حيزاً (حجم)","لأن الماء تبخر","لأن الكرة ذابت","لأن الكأس انكسر"], correct:0 },
+    { q:"ما هو تعريف الحجم؟", answers:["الحيز الذي يشغله الجسم","وزن الجسم على الميزان","مقدار المادة","قوة الجاذبية"], correct:0 },
+    { q:"هل الشيء الأكبر حجماً يكون دائماً أثقل كتلة؟", answers:["ليس دائماً (مثل الإسفنج)","نعم دائماً","فقط في الماء","لا أعرف"], correct:0 },
+    { q:"ما هي الأداة التي استخدمتها المعلمة لمقارنة الثقل؟", answers:["الميزان","المسطرة","الساعة","المجهر"], correct:0 },
+    { q:"من هي الطالبة التي قالت إن الإسفنج أثقل في البداية؟", answers:["دانة","فاطمة","عبير","ليلى"], correct:0 },
+    { q:"كيف وصفت دانة العلم في نهاية القصة؟", answers:["العلم ممتع فعلاً","العلم صعب جداً","العلم طويل","العلم غريب"], correct:0 },
+    { q:"الدرس كان يتحدث عن الفرق بين؟", answers:["الكتلة والحجم","الليل والنهار","البر والبحر","الأسد والفيل"], correct:0 }
+];
+
+let score = 0;
+let answeredCount = 0;
+const quizContainer = document.getElementById("quiz");
+
+questions.forEach((item, i) => {
+    let shuffled = item.answers
+        .map((a, index) => ({ text: a, correct: index === item.correct }))
+        .sort(() => Math.random() - 0.5);
+
+    let html = `
+        <div class="qbox">
+            <span class="q-text">${i + 1}. ${item.q}</span>
+            <div class="options-grid">
+                ${shuffled.map(ans => `<button data-correct="${ans.correct}" onclick="check(this)">${ans.text}</button>`).join('')}
+            </div>
+        </div>`;
+    quizContainer.innerHTML += html;
+});
+
+function check(btn) {
+    let parent = btn.parentElement.parentElement;
+    if (parent.classList.contains("answered")) return;
+    parent.classList.add("answered");
+    answeredCount++;
+
+    let buttons = parent.querySelectorAll("button");
+    let isCorrect = btn.dataset.correct === "true";
+
+    buttons.forEach(b => {
+        if (b.dataset.correct === "true") b.classList.add("correct");
+        else if (b === btn) b.classList.add("wrong");
+        b.disabled = true;
+    });
+
+    if (isCorrect) {
+        score++;
+        document.getElementById("score").innerText = score;
+        document.getElementById("correctSound").play();
+    } else {
+        document.getElementById("wrongSound").play();
+    }
+
+    if (answeredCount === questions.length) {
+        setTimeout(() => {
+            document.getElementById("final-screen").style.display = "block";
+            document.getElementById("final-msg").innerHTML = score >= 7 ? "🎉 مبروك! لقد فهمت الدرس مثل دانة وفاطمة!" : "📚 حاول مراجعة القصة مرة أخرى يا بطل";
+            document.getElementById("final-msg").innerHTML += `<br>نتيجتك: ${score} من 10`;
+        }, 800);
+    }
+}
+</script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+<veepn-lock-screen><template shadowrootmode="open"><style>html{box-sizing:border-box;text-size-adjust:100%;word-break:normal;tab-size:4}*,:before,:after{background-repeat:no-repeat;box-sizing:border-box}:before,:after{text-decoration:inherit;vertical-align:inherit}*{padding:0;margin:0}hr{overflow:visible;height:0;color:inherit;border:0;border-top:1px solid}details,main{display:block}summary{display:list-item}small{font-size:80%}[hidden]{display:none!important}abbr[title]{border-bottom:none;text-decoration:underline;text-decoration:underline dotted}a{background-color:transparent}a:active,a:hover{outline-width:0}code,kbd,pre,samp{font-family:monospace}pre{font-size:1em}b,strong{font-weight:bolder}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{border-color:inherit;text-indent:0}iframe{border-style:none}input{border-radius:0}[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto}[type=search]{appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-decoration{appearance:none}textarea{overflow:auto;resize:vertical}button,input,optgroup,select,textarea{font:inherit;color:inherit}optgroup{font-weight:700}button{overflow:visible}button,select{text-transform:none}button,[type=button],[type=reset],[type=submit],[role=button]{cursor:pointer}button::-moz-focus-inner,[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner{border-style:none;padding:0}button,html [type=button],[type=reset],[type=submit]{appearance:auto}button,input,select,textarea{background-color:transparent;border-style:none}button:-moz-focusring,[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner{outline:1px dotted ButtonText}select{appearance:none}a:focus,button:focus,input:focus,select:focus,textarea:focus{outline-width:0}select::-ms-expand{display:none}select::-ms-value{color:currentcolor}legend{border:0;color:inherit;display:table;white-space:normal;max-width:100%}::-webkit-file-upload-button{appearance:auto;color:inherit;font:inherit}[disabled]{cursor:default}img{border-style:none}progress{vertical-align:baseline}[aria-busy=true]{cursor:progress}[aria-controls]{cursor:pointer}[aria-disabled=true]{cursor:default}ul,ol{list-style-type:none}figure{margin:0}@keyframes slide-in{0%{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}.gradient-blue{background:radial-gradient(106.41% 128.47% at 50.15% 128.47%,#23abff,#3066ff)}.gradient-green{background:radial-gradient(92.26% 118.88% at 50.15% .13%,#00c3c3,#00aab3)}.gradient-purple{background:radial-gradient(165.12% 115.56% at 50.15% .13%,#a15aff,#00a0eb)}.bg-blue{background-color:#f2f5ff}.bg-purple{background-color:#f7f0ff}.bg-green{background-color:#ebffed}.lock-screen{font-family:FigtreeVF,sans-serif;letter-spacing:normal;position:fixed;z-index:2147483638;right:24px;bottom:24px;width:327px;border-radius:24px;overflow:hidden;box-shadow:0 24px 32px #00000014;animation:slide-in .3s ease-in-out forwards}.lock-screen__content{position:relative;padding:24px 24px 64px}.lock-screen__close{position:absolute;top:16px;right:16px;width:24px;height:24px;display:flex;align-items:center;justify-content:center;opacity:.5}.lock-screen__label{height:26px;width:fit-content;border-radius:50px;background-color:#fff3;padding-inline:16px;display:flex;align-items:center;justify-content:center;gap:8px;color:#fff;font-size:12px;line-height:18px;margin:-8px auto 16px}.lock-screen__title{color:#fff;text-align:center;font-size:20px;line-height:28px;font-weight:600;margin-bottom:8px}.lock-screen__description{color:#f5f6f7;text-align:center;font-size:14px;line-height:20px}.lock-screen__description b{font-weight:600}.lock-screen__card{position:relative;z-index:1;margin-top:-44px;background-color:#fff;border-radius:24px;padding:32px 20px 20px}.lock-screen__inner{margin-bottom:24px}.lock-screen__submit{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:16px;height:40px;width:100%;border-radius:12px;padding-inline:16px;background-color:#f70;color:#fff;margin-bottom:16px}.lock-screen__skip{display:flex;align-items:center;justify-content:center;font-size:14px;line-height:20px;color:#82829c;margin-inline:auto}.price-card{border:1px solid #f2f2fc;background:linear-gradient(254.14deg,#fafbff .04%,#f5f8ff 100.04%);border-radius:24px;padding:24px 28px}.price-card__label{color:#4a5764;text-align:center;font-size:14px;line-height:20px;text-transform:uppercase;margin-bottom:16px}.price-card__price{display:flex;justify-content:center;align-items:flex-start;column-gap:2px;margin-bottom:12px}.price-card__currency{color:#515478;font-size:18px;line-height:28px}.price-card__number{color:#14142a;text-align:center;font-size:64px;line-height:54px}.price-card__wrap{display:flex;flex-direction:column}.price-card__decimal{color:#515478;font-size:18px;line-height:28px;font-weight:600}.price-card__period{color:#515478;font-size:14px;line-height:20px;margin-top:-6px}.price-card__discount{position:relative;display:flex;align-items:center;justify-content:center;margin-bottom:12px}.price-card__discount-divider{position:absolute;z-index:0;top:50%;left:0;width:100%;height:1px;background-color:#dbe2f9;transform:translateY(-50%)}.price-card__discount-icon{position:absolute;z-index:1;top:50%;left:50%;transform:translate(-50%,-50%)}.price-card__discount-text{position:relative;z-index:2;color:#fff;font-size:12px;font-weight:600;line-height:18px}.price-card__features{display:flex;align-items:center;justify-content:center;column-gap:16px}.price-card__feature{color:#222e3a;font-size:14px;line-height:20px;display:flex;align-items:center;gap:6px}.price-card__feature:before{content:"";display:block;width:4px;height:4px;background-color:#20df9e;border-radius:50%;flex-shrink:0}.features-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.features-list__item{display:flex;flex-direction:column;align-items:center;gap:6px}.features-list__icon{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center}.features-list__text{color:#293a53;text-align:center;font-size:16px;line-height:24px;letter-spacing:-.1px}</style></template><style>@font-face{font-family:FigtreeVF;src:url(chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/fonts/FigtreeVF.woff2) format("woff2 supports variations"),url(chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/fonts/FigtreeVF.woff2) format("woff2-variations");font-weight:100 1000;font-display:swap}</style></veepn-lock-screen><veepn-intro-offer><template shadowrootmode="open"><style>html{box-sizing:border-box;text-size-adjust:100%;word-break:normal;tab-size:4}*,:before,:after{background-repeat:no-repeat;box-sizing:border-box}:before,:after{text-decoration:inherit;vertical-align:inherit}*{padding:0;margin:0}hr{overflow:visible;height:0;color:inherit;border:0;border-top:1px solid}details,main{display:block}summary{display:list-item}small{font-size:80%}[hidden]{display:none!important}abbr[title]{border-bottom:none;text-decoration:underline;text-decoration:underline dotted}a{background-color:transparent}a:active,a:hover{outline-width:0}code,kbd,pre,samp{font-family:monospace}pre{font-size:1em}b,strong{font-weight:bolder}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{border-color:inherit;text-indent:0}iframe{border-style:none}input{border-radius:0}[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto}[type=search]{appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-decoration{appearance:none}textarea{overflow:auto;resize:vertical}button,input,optgroup,select,textarea{font:inherit;color:inherit}optgroup{font-weight:700}button{overflow:visible}button,select{text-transform:none}button,[type=button],[type=reset],[type=submit],[role=button]{cursor:pointer}button::-moz-focus-inner,[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner{border-style:none;padding:0}button,html [type=button],[type=reset],[type=submit]{appearance:button}button,input,select,textarea{background-color:transparent;border-style:none}button:-moz-focusring,[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner{outline:1px dotted ButtonText}select{appearance:none}a:focus,button:focus,input:focus,select:focus,textarea:focus{outline-width:0}select::-ms-expand{display:none}select::-ms-value{color:currentcolor}legend{border:0;color:inherit;display:table;white-space:normal;max-width:100%}::-webkit-file-upload-button{appearance:button;color:inherit;font:inherit}[disabled]{cursor:default}img{border-style:none}progress{vertical-align:baseline}[aria-busy=true]{cursor:progress}[aria-controls]{cursor:pointer}[aria-disabled=true]{cursor:default}ul,ol{list-style-type:none}figure{margin:0}@keyframes slide-in{0%{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}.offer-popup{font-family:FigtreeVF,sans-serif;position:fixed;right:16px;bottom:16px;z-index:2147483638;width:327px;border-radius:12px;overflow:hidden;background-color:#fff;box-shadow:0 0 16px #293a5333;animation:slide-in .3s ease-in-out forwards}.offer-popup__close{position:absolute;top:8px;right:8px;z-index:1;width:24px;height:24px;cursor:pointer;opacity:.5}.offer-popup__header{background:radial-gradient(50.52% 128.47% at 50.15% 128.47%,#23abff,#3066ff);padding:24px 24px 12px}.offer-popup__title{font-weight:700;font-size:20px;line-height:28px;text-align:center;color:#fff;margin:0}.offer-popup__main{padding:24px 20px 32px}.offer-popup__subtitle{color:#293a53;font-size:22px;line-height:32px;text-align:center;margin:0 0 24px}.offer-popup__subtitle span{color:#f70}.offer-popup__list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.offer-popup__item{display:flex;flex-direction:column;align-items:center;row-gap:6px;text-align:center;color:#293a53;font-size:16px;line-height:24px}.offer-popup__icon{margin:0;display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:12px;background-color:#ebefff}.offer-popup__footer{padding:0 20px 20px;display:flex;flex-direction:column;row-gap:16px}.offer-popup__submit{display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;height:40px;border-radius:12px;padding-inline:16px;background-color:#f70;color:#fff;cursor:pointer}.offer-popup__cancel{display:flex;align-items:center;justify-content:center;font-weight:400;font-size:14px;color:#82829c;cursor:pointer}</style></template><style>@font-face{font-family:FigtreeVF;src:url(chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/fonts/FigtreeVF.woff2) format("woff2 supports variations"),url(chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/fonts/FigtreeVF.woff2) format("woff2-variations");font-weight:100 1000;font-display:swap}</style></veepn-intro-offer></body></html>
